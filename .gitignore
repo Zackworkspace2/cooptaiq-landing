@@ -5,6 +5,12 @@ cooptaiq_landing_dark (1).html
 # Internal product prototypes — do not publish
 dash/
 
+# Cloudflare Worker source — deployed separately
+cloudflare/
+
+# Private security notes
+SECURITY.md
+
 # Local test tooling
 .deps/
 _test/
@@ -12,5 +18,8 @@ _test/
 Thumbs.db
 .DS_Store
 
-# Private security notes
-SECURITY.md
+# Local secrets
+.env
+.env.*
+*.pem
+*.key

@@ -8,8 +8,16 @@
       "headers": [
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "X-Permitted-Cross-Domain-Policies", "value": "none" },
+        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" },
+        { "key": "Cross-Origin-Resource-Policy", "value": "same-origin" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-erRq5qGi42ntJtlvYUjhbG6beV7FTxRdRlCcfpbEnL0=' 'sha256-OthjhKqZ10ardoaH8M0aqvkW4vtgJUUBLXSHrRSkLJU=' 'sha256-DrJkscujTrILCSG4BjcbY7MSb2dTa5J0miytDeZT1+c=' 'sha256-75hYVATy0xXQkwoz/8Ou9Dsl4Ja/p9afFp1K1Mbo4eY=' 'sha256-Khzorz8J3t9Kxnx1d8bbjQFbsx4V08Xpuh7rKUoS/Nk='; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'none'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io https://cooptaiq-newsletter.cooptaiq.workers.dev; form-action 'self' https://formspree.io; frame-ancestors 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; manifest-src 'self'; media-src 'none'; worker-src 'none'; upgrade-insecure-requests"
+        }
       ]
     }
   ]
