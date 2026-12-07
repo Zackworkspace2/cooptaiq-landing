@@ -11,3 +11,6 @@ _test/
 .vercel/
 Thumbs.db
 .DS_Store
+
+# Private security notes
+SECURITY.md
